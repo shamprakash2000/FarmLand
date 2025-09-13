@@ -21,7 +21,7 @@ app.use(cors());
 app.use(express.json({ limit: "10mb" }));
 const PORT = process.env.PORT || 8080;
 mongoConnection();
-const stripe = new Stripe("sk_test_51OYphVSIebbx1BJCNAITeg0nA6CaflgvU4TmUBZfiJ7v0mFa4XMtvDQKbwpxFiJcOI7k0RKFbqXpuWNllRaWSdhQ00Kx8aNwVJ");
+const stripe = new Stripe("");//sk_test_51OYphVSIebbx1BJCNAITeg0nA6CaflgvU4TmUBZfiJ7v0mFa4XMtvDQKbwpxFiJcOI7k0RKFbqXpuWNllRaWSdhQ00Kx8aNwVJ
 console.log("Backend port", PORT);
 
 app.get("/", (request, response) => {
